@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B5 (Homeostasis & Response) Interactive End of Unit Assessment</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter Font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        /* Custom scrollbar for textareas */
+        textarea::-webkit-scrollbar { width: 6px; }
+        textarea::-webkit-scrollbar-thumb { background-color: #cbd5e1; border-radius: 3px; }
+        textarea::-webkit-scrollbar-track { background-color: #f1f5f9; }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl p-6 md:p-10">
+
+        <!-- Header and Timer -->
+        <header class="mb-8 border-b pb-4 flex flex-col sm:flex-row justify-between items-start sm:items-center">
+            <h1 class="text-3xl font-extrabold text-blue-800 mb-2 sm:mb-0">B5 (Homeostasis & Response) Interactive End of Unit Assessment</h1>
+            <div id="timer" class="text-xl font-bold bg-yellow-100 text-yellow-800 py-2 px-4 rounded-lg shadow-md transition duration-300">
+                Time Remaining: 30:00
+            </div>
+        </header>
+
+        <!-- Grade Boundaries and Max Marks Info -->
+        <div class="mb-8 p-4 bg-blue-50 border-l-4 border-blue-500 rounded-lg text-sm text-blue-700">
+            <h2 class="font-bold text-base mb-1">Assessment Information:</h2>
+            <p>Total Marks: 24. Grade boundaries are calculated on the final percentage score.</p>
+        </div>
+
+        <!-- Assessment Questions -->
+        <section id="questions-section">
+
+            <!-- Question 1: Blood Glucose & Diabetes (6 marks) -->
+            <div class="question-block mb-8 p-6 border border-gray-200 rounded-lg bg-gray-50 shadow-sm">
+                <h3 class="text-xl font-semibold text-gray-700 mb-3">1. Blood Glucose & Diabetes (6 marks)</h3>
+                <p class="mb-4 text-gray-600">A doctor is comparing how two patients manage their blood glucose levels:</p>
+                <ul class="list-disc list-inside ml-4 mb-4 text-gray-500">
+                    <li>Patient A has Type 1 diabetes and injects insulin regularly.</li>
+                    <li>Patient B has Type 2 diabetes and controls their condition through diet and exercise.</li>
+                </ul>
+                <p class="font-medium text-gray-800 mb-3">Evaluate how hormones control blood glucose levels in healthy individuals and explain how the two types of diabetes can be managed. In your answer, discuss the role of insulin and glucagon, and how understanding these hormones helps improve treatment and lifestyle management for diabetic patients.</p>
+                <textarea id="q1-answer" rows="8" class="w-full p-3 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500 transition duration-150" placeholder="Type your answer here..."></textarea>
+                <div id="q1-feedback" class="feedback-area mt-3 p-3 text-sm rounded-md hidden"></div>
+            </div>
+
+            <!-- Question 2: Hormonal Contraception (6 marks) -->
+            <div class="question-block mb-8 p-6 border border-gray-200 rounded-lg bg-gray-50 shadow-sm">
+                <h3 class="text-xl font-semibold text-gray-700 mb-3">2. Hormonal Contraception (6 marks)</h3>
+                <p class="mb-4 text-gray-600">A 25-year-old woman is considering different methods of contraception. She has read that hormonal contraceptives, such as the combined oral contraceptive pill, work by altering the levels of reproductive hormones.</p>
+                <p class="font-medium text-gray-800 mb-3">Explain how hormonal contraceptives prevent pregnancy and discuss the advantages and potential side effects of using these methods in real-life situations.</p>
+                <textarea id="q2-answer" rows="8" class="w-full p-3 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500 transition duration-150" placeholder="Type your answer here..."></textarea>
+                <div id="q2-feedback" class="feedback-area mt-3 p-3 text-sm rounded-md hidden"></div>
+            </div>
+
+            <!-- Question 3: Synaptic Transmission & Venom (6 marks) -->
+            <div class="question-block mb-8 p-6 border border-gray-200 rounded-lg bg-gray-50 shadow-sm">
+                <h3 class="text-xl font-semibold text-gray-700 mb-3">3. Synaptic Transmission & Venom (6 marks)</h3>
+                <p class="mb-4 text-gray-600">A person is bitten by a venomous snake. Some snake venoms contain chemicals that affect synapses in the nervous system.</p>
+                <p class="font-medium text-gray-800 mb-3">Explain how snake venom can interfere with synaptic transmission and discuss how this understanding can be applied in real-life medical treatment.</p>
+                <textarea id="q3-answer" rows="8" class="w-full p-3 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500 transition duration-150" placeholder="Type your answer here..."></textarea>
+                <div id="q3-feedback" class="feedback-area mt-3 p-3 text-sm rounded-md hidden"></div>
+            </div>
+
+            <!-- Question 4: Reaction Time Investigation (6 marks) -->
+            <div class="question-block mb-8 p-6 border border-gray-200 rounded-lg bg-gray-50 shadow-sm">
+                <h3 class="text-xl font-semibold text-gray-700 mb-3">4. Reaction Time Investigation (6 marks)</h3>
+                <p class="mb-4 text-gray-600">The British Army uses reaction time tests during recruitment to assess how quickly candidates can respond to visual signals. A student wants to investigate how different factors affect reaction time using a computer program that measures how quickly a person clicks on an image when it appears on the screen.</p>
+                <p class="font-medium text-gray-800 mb-3">Evaluate how this investigation could be designed and carried out safely and fairly to obtain valid and reliable results. In your answer, you should:
+                    <ul class="list-disc list-inside ml-6 mt-2 text-gray-500">
+                        <li>Describe how the experiment could be set up and conducted.</li>
+                        <li>Identify the independent, dependent, and control variables.</li>
+                        <li>Explain how the accuracy and reliability of the results could be improved.</li>
+                        <li>Discuss how the results could relate to real-life applications, such as how quick reaction times are important for soldiers responding to visual cues in combat or training environments.</li>
+                    </ul>
+                </p>
+                <textarea id="q4-answer" rows="8" class="w-full p-3 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500 transition duration-150" placeholder="Type your answer here..."></textarea>
+                <div id="q4-feedback" class="feedback-area mt-3 p-3 text-sm rounded-md hidden"></div>
+            </div>
+
+        </section>
+
+        <!-- Submit Button -->
+        <div class="flex justify-center mt-10">
+            <button id="submit-btn" onclick="handleSubmit()" class="px-8 py-4 bg-blue-600 text-white font-bold text-lg rounded-xl shadow-lg hover:bg-blue-700 transition duration-200 disabled:opacity-50 disabled:cursor-not-allowed">
+                Submit & Get AI Feedback
+            </button>
+        </div>
+
+        <!-- Results Section -->
+        <section id="results-section" class="mt-12 p-8 bg-green-50 border-2 border-green-300 rounded-xl shadow-inner hidden">
+            <h2 class="text-3xl font-extrabold text-green-800 mb-4 text-center">Assessment Results</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                <div class="p-4 bg-white rounded-lg shadow-md border-b-4 border-green-400">
+                    <p class="text-sm font-medium text-gray-500">Total Marks Scored</p>
+                    <p id="marks-scored" class="text-3xl font-bold text-green-600 mt-1">0 / 24</p>
+                </div>
+                <div class="p-4 bg-white rounded-lg shadow-md border-b-4 border-green-400">
+                    <p class="text-sm font-medium text-gray-500">Percentage Score</p>
+                    <p id="percentage-score" class="text-3xl font-bold text-green-600 mt-1">0.0%</p>
+                </div>
+                <div class="p-4 bg-white rounded-lg shadow-md border-b-4 border-green-400">
+                    <p class="text-sm font-medium text-gray-500">Final Grade</p>
+                    <p id="final-grade" class="text-3xl font-bold text-green-600 mt-1">U</p>
+                </div>
+            </div>
+            <p class="text-center text-sm mt-4 text-green-700 font-medium">Review the individual feedback next to each question for detailed analysis.</p>
+        </section>
+
+        <!-- Loading Indicator -->
+        <div id="loading-indicator" class="mt-10 hidden flex justify-center items-center p-4 bg-yellow-100 rounded-lg shadow-lg">
+            <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-yellow-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            <span class="text-yellow-700 font-medium">Marking your paper and generating tailored feedback (this may take a moment)...</span>
+        </div>
+
+    </div>
+
+    <script type="module">
+        // Global constants
+        const MAX_MARKS = 24;
+        const TIMER_DURATION_MINUTES = 30; // 30 minutes
+        const GRADE_BOUNDARIES = [
+            { percentage: 75, grade: '9' },
+            { percentage: 70, grade: '8' },
+            { percentage: 60, grade: '7' },
+            { percentage: 50, grade: '6' },
+            { percentage: 45, grade: '5' },
+            { percentage: 40, grade: '4' },
+            { percentage: 30, grade: '3' },
+            { percentage: 20, grade: '2' },
+            { percentage: 10, grade: '1' },
+            { percentage: 0, grade: 'U' }, // Default for < 10%
+        ];
+
+        const questionIds = [1, 2, 3, 4];
+        let timerInterval;
+        let timeRemainingSeconds = TIMER_DURATION_MINUTES * 60;
+        let isTimerRunning = true;
+
+        // API Configuration (API Key is required for the fetch request)
+        const apiKey = "AIzaSyBmhesJJtr9l7jheBSFCToLf23c43YPUEg" // API key is automatically provided by the platform if left empty
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+        // --- Timer Logic ---
+        function startTimer() {
+            const timerDisplay = document.getElementById('timer');
+
+            timerInterval = setInterval(() => {
+                if (!isTimerRunning) return;
+
+                timeRemainingSeconds--;
+                if (timeRemainingSeconds <= 0) {
+                    clearInterval(timerInterval);
+                    timeRemainingSeconds = 0;
+                    isTimerRunning = false;
+                    timerDisplay.textContent = 'Time Up! (00:00)';
+                    timerDisplay.classList.remove('bg-yellow-100', 'text-yellow-800');
+                    timerDisplay.classList.add('bg-red-500', 'text-white');
+                    document.getElementById('submit-btn').disabled = true;
+                    // Optional: automatically submit if time runs out, but for simplicity we'll just disable the button.
+                }
+
+                const minutes = String(Math.floor(timeRemainingSeconds / 60)).padStart(2, '0');
+                const seconds = String(timeRemainingSeconds % 60).padStart(2, '0');
+                timerDisplay.textContent = `Time Remaining: ${minutes}:${seconds}`;
+
+                // Change color when time is low
+                if (timeRemainingSeconds <= 300 && timeRemainingSeconds > 0) { // Last 5 minutes
+                    timerDisplay.classList.remove('bg-yellow-100', 'text-yellow-800');
+                    timerDisplay.classList.add('bg-orange-100', 'text-orange-800');
+                }
+            }, 1000);
+        }
+
+        // --- Grading Logic ---
+        function calculateGrade(percentage) {
+            for (const boundary of GRADE_BOUNDARIES) {
+                if (percentage >= boundary.percentage) {
+                    return boundary.grade;
+                }
+            }
+            return 'U'; // Should catch by the last boundary, but as a safeguard
+        }
+
+        // --- API & Submission Logic ---
+        async function handleSubmit() {
+            if (!isTimerRunning) {
+                // IMPORTANT: Use custom modal/message box instead of alert()
+                console.error("Time has run out! Submission blocked.");
+                return;
+            }
+
+            // Disable submissions and show loading
+            isTimerRunning = false;
+            clearInterval(timerInterval);
+            document.getElementById('submit-btn').disabled = true;
+            document.getElementById('loading-indicator').classList.remove('hidden');
+
+            const answers = questionIds.map(id => ({
+                questionNumber: id,
+                answer: document.getElementById(`q${id}-answer`).value || "[No Answer Provided]"
+            }));
+
+            // Construct the single query for the AI marker
+            const userQuery = `Mark the following four student answers (Q1 to Q4) for a GCSE Biology 6-mark assessment on Homeostasis. The total maximum mark is 6 for each question. Use a single JSON response array following the schema.\n\n` +
+                answers.map(a => `--- Q${a.questionNumber} (6 Marks) ---\nAnswer:\n${a.answer}\n`).join('\n');
+
+            const systemPrompt = `You are a strict, expert GCSE Biology examiner and tutor. Provide accurate marks out of 6 (use integers or half-marks, e.g., 4.5) for each of the student's four answers. The marking must be based on the scientific accuracy and detail required by the GCSE 9-1 curriculum. Provide concise, constructive feedback tailored to the specific scientific content of the question. Your final output MUST be a JSON array strictly following the provided schema.`;
+
+            // Define the structure for the AI's response
+            const responseSchema = {
+                type: "ARRAY",
+                items: {
+                    type: "OBJECT",
+                    properties: {
+                        "questionNumber": { "type": "NUMBER", "description": "The ID of the question (1, 2, 3, or 4)." },
+                        "marksAwarded": { "type": "NUMBER", "description": "The mark awarded out of 6 (can be a decimal like 4.5)." },
+                        "feedback": { "type": "STRING", "description": "Constructive feedback tailored for a GCSE student." }
+                    },
+                    required: ["questionNumber", "marksAwarded", "feedback"]
+                }
+            };
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: responseSchema
+                },
+            };
+
+            let jsonResponse;
+            try {
+                // Implementing basic exponential backoff
+                const maxRetries = 3;
+                let delay = 1000;
+
+                for (let i = 0; i < maxRetries; i++) {
+                    const response = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.ok) {
+                        const result = await response.json();
+                        const rawJson = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                        jsonResponse = JSON.parse(rawJson);
+                        break; // Success
+                    } else if (response.status === 429 && i < maxRetries - 1) {
+                        console.warn(`API Rate limit hit. Retrying in ${delay / 1000}s...`);
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        delay *= 2; // Exponential backoff
+                    } else {
+                        throw new Error(`API failed with status: ${response.status}`);
+                    }
+                }
+
+                if (!jsonResponse) throw new Error("Failed to get a valid JSON response after retries.");
+
+                let totalMarks = 0;
+
+                // Process and display feedback
+                jsonResponse.forEach(item => {
+                    const qId = item.questionNumber;
+                    const feedbackElement = document.getElementById(`q${qId}-feedback`);
+                    const score = Math.min(6, Math.max(0, item.marksAwarded)); // Clamp score between 0 and 6
+                    totalMarks += score;
+
+                    feedbackElement.innerHTML = `
+                        <p class="font-bold text-lg text-green-700 mb-1">Mark: ${score} / 6</p>
+                        <p class="text-gray-700">${item.feedback}</p>
+                    `;
+                    feedbackElement.classList.remove('hidden');
+                    feedbackElement.classList.add('bg-green-100', 'border-l-4', 'border-green-500');
+                });
+
+                // Calculate final results
+                const percentage = (totalMarks / MAX_MARKS) * 100;
+                const finalGrade = calculateGrade(percentage);
+
+                // Update results section
+                document.getElementById('marks-scored').textContent = `${totalMarks.toFixed(1)} / ${MAX_MARKS}`;
+                document.getElementById('percentage-score').textContent = `${percentage.toFixed(1)}%`;
+                document.getElementById('final-grade').textContent = finalGrade;
+                document.getElementById('results-section').classList.remove('hidden');
+
+            } catch (error) {
+                console.error("Error during marking process:", error);
+                document.getElementById('results-section').classList.remove('bg-green-50', 'border-green-300');
+                document.getElementById('results-section').classList.add('bg-red-50', 'border-red-300');
+                document.getElementById('results-section').innerHTML = `
+                    <h2 class="text-2xl font-bold text-red-800 text-center">Marking Error</h2>
+                    <p class="text-center text-red-700 mt-2">Could not generate feedback. Please check the console for details.</p>
+                `;
+                document.getElementById('results-section').classList.remove('hidden');
+            } finally {
+                // Hide loading indicator
+                document.getElementById('loading-indicator').classList.add('hidden');
+            }
+        }
+
+        // Initialize Firebase services (MANDATORY for Canvas environment)
+        // Although Firestore is not used, this initialization is required to get the necessary
+        // environment variables and complete the setup as per the required protocol.
+        let app, db, auth;
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : {};
+
+        async function initializeFirebase() {
+            try {
+                // Dynamically import Firebase modules
+                const { initializeApp } = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js");
+                const { getAuth, signInAnonymously, signInWithCustomToken } = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js");
+                const { getFirestore, setLogLevel } = await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js");
+
+                // Set logging for debugging
+                setLogLevel('Debug');
+
+                app = initializeApp(firebaseConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+
+                const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+                if (initialAuthToken) {
+                    await signInWithCustomToken(auth, initialAuthToken);
+                    console.log("Firebase signed in with custom token.");
+                } else {
+                    await signInAnonymously(auth);
+                    console.log("Firebase signed in anonymously.");
+                }
+            } catch (error) {
+                console.error("Firebase Initialization Error:", error);
+            }
+        }
+
+        // Start the timer and initialize on load
+        window.onload = function() {
+            initializeFirebase();
+            startTimer();
+        };
+
+        // Expose function globally for the onclick attribute
+        window.handleSubmit = handleSubmit;
+
+    </script>
+</body>
+</html>
